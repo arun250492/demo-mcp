@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+demo.db
+gmail_token.json
+gmail_credentials.json
